@@ -64,3 +64,15 @@ Giá niêm yết bằng USD. Giá có thể thay đổi, hãy luôn kiểm tra t
 ## Bài viết
 
 - [Kiểm thử bản địa hoá và xác minh quảng cáo theo khu vực bằng Playwright + proxy dân cư](https://ipvora.substack.com/p/kiem-thu-ban-ia-hoa-va-xac-minh-quang)
+- [Thu thập dữ liệu công khai có trách nhiệm: từ Nghị định 13/2023 đến Luật Bảo vệ dữ liệu cá nhân 2025](https://viblo.asia/p/thu-thap-du-lieu-cong-khai-co-trach-nhiem-tu-nghi-dinh-132023-den-luat-bao-ve-du-lieu-ca-nhan-2025-OXLA01GrJGr)
+- [Kiểm tra rò rỉ DNS, WebRTC và IPv6 khi chạy Playwright qua proxy dân cư](https://viblo.asia/p/kiem-tra-ro-ri-dns-webrtc-va-ipv6-khi-chay-playwright-qua-proxy-dan-cu-gdJzvAqkJz5)
+- [Kiểm tra sức khỏe proxy dân cư trước khi đưa vào CI: IP exit, quốc gia, mã lỗi 407/429/502 và timeout](https://ipvora.mataroa.blog/blog/kiem-tra-suc-khoe-proxy-dan-cu-truoc-khi-ua-vao-ci-ip-exit-quoc-gia-ma-loi-407429502-va-timeout/)
+- [Đo và kiểm soát dung lượng khi dùng proxy dân cư tính phí theo GB](https://viblo.asia/p/do-va-kiem-soat-dung-luong-khi-dung-proxy-dan-cu-tinh-phi-theo-gb-18J2ew5E4YK)
+- [Giữ cookie và phiên làm việc khi IP xoay: cookie jar, sticky session 1–120 phút, và khi nào cần IP tĩnh](https://dev.to/ipvora/giu-cookie-va-phien-lam-viec-khi-ip-xoay-cookie-jar-sticky-session-1-120-phut-va-khi-nao-can-ip-58lp)
+- [Chọn quốc gia IP thoát khi nghiên cứu thị trường: Việt Nam, Mỹ, Nhật Bản và châu Âu](https://viblo.asia/p/chon-quoc-gia-ip-thoat-khi-nghien-cuu-thi-truong-viet-nam-my-nhat-ban-va-chau-au-K9Vy8rNXLQR)
+- [Kiểm soát số kết nối song song khi dùng proxy dân cư: semaphore, một sticky session cho mỗi worker](https://dev.to/ipvora/kiem-soat-so-ket-noi-song-song-khi-dung-proxy-dan-cu-semaphore-mot-sticky-session-cho-moi-worker-2i98)
+- [Cấu hình proxy bằng biến môi trường: vì sao `http_proxy` viết thường và `HTTP_PROXY` viết hoa không giống nhau giữa curl và Python](https://ipvora.substack.com/p/cau-hinh-proxy-bang-bien-moi-truong)
+- [Đọc và chuẩn hóa danh sách proxy an toàn: từ `ip:port:user:pass` sang URL proxy, không làm lộ mật khẩu](https://dev.to/ipvora/doc-va-chuan-hoa-danh-sach-proxy-an-toan-tu-ipportuserpass-sang-url-proxy-khong-lam-lo-mat-be1)
+- [Phân loại lỗi và retry có ngân sách khi đi qua proxy dân cư (httpx)](https://ipvora.substack.com/p/phan-loai-loi-va-retry-co-ngan-sach)
+- [Tách timeout kết nối và timeout đọc khi đi qua proxy dân cư: connect, read, và deadline tổng](https://ipvora.hashnode.dev/t-ch-timeout-k-t-n-i-v-timeout-c-khi-i-qua-proxy-d-n-c-connect-read-v-deadline-t-ng)
+- [Yêu cầu HTTP có điều kiện qua proxy dân cư: ETag, If-Modified-Since, 304 và cache cục bộ theo quốc gia IP thoát](https://ipvora.hashnode.dev/y-u-c-u-http-c-i-u-ki-n-qua-proxy-d-n-c-etag-if-modified-since-304-v-cache-c-c-b-theo-qu-c-gia-ip-tho-t)
