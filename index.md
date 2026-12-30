@@ -76,3 +76,8 @@ Giá niêm yết bằng USD. Giá có thể thay đổi, hãy luôn kiểm tra t
 - [Phân loại lỗi và retry có ngân sách khi đi qua proxy dân cư (httpx)](https://ipvora.substack.com/p/phan-loai-loi-va-retry-co-ngan-sach)
 - [Tách timeout kết nối và timeout đọc khi đi qua proxy dân cư: connect, read, và deadline tổng](https://ipvora.hashnode.dev/t-ch-timeout-k-t-n-i-v-timeout-c-khi-i-qua-proxy-d-n-c-connect-read-v-deadline-t-ng)
 - [Yêu cầu HTTP có điều kiện qua proxy dân cư: ETag, If-Modified-Since, 304 và cache cục bộ theo quốc gia IP thoát](https://ipvora.hashnode.dev/y-u-c-u-http-c-i-u-ki-n-qua-proxy-d-n-c-etag-if-modified-since-304-v-cache-c-c-b-theo-qu-c-gia-ip-tho-t)
+- [Xử lý chuyển hướng HTTP (301/302/307/308) và geo-redirect qua proxy dân cư: theo dõi từng bước và chặn vòng lặp](https://ipvora.mataroa.blog/blog/xu-ly-chuyen-huong-http-301302307308-va-geo-redirect-qua-proxy-dan-cu-theo-doi-tung-buoc-va-chan-vong-lap/)
+- [Định tuyến chọn lọc (split-routing) và quy tắc NO_PROXY khi dùng proxy dân cư trong curl và Python](https://ipvora.substack.com/p/inh-tuyen-chon-loc-split-routing)
+- [Quản lý connection pool và HTTP keep-alive khi dùng proxy dân cư trong Python (requests và httpx)](https://ipvora.substack.com/p/quan-ly-connection-pool-va-http-keep)
+- [Gỡ lỗi đường hầm HTTPS (HTTP CONNECT), lỗi TLS/SSL và chứng chỉ CA khi đi qua proxy dân cư trong Python và curl](https://ipvora.substack.com/p/go-loi-uong-ham-https-http-connect)
+- [Tải tệp lớn, HTTP Range (206) và nối tiếp tải dở (resume) qua proxy dân cư trong Python và curl](https://ipvora.substack.com/p/tai-tep-lon-http-range-206-va-noi)
